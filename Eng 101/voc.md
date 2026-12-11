@@ -1,167 +1,134 @@
-# Common English Words for Writing Definitions
+# ENG101 Vocabulary + Connective Words
 
-## 1. Definition likhne ke important words
+## PART 1: Important Vocabulary
 
-| English Word / Phrase | Roman Urdu Meaning |
-|---|---|
-| Refers to | Kisi cheez ko refer karta hai |
-| Means | Matlab hota hai |
-| Defined as | Is ki definition hai |
-| Known as | Is naam se jana jata hai |
-| Called | Kaha jata hai |
-| Describes | Bayan karta hai |
-| Represents | Numayandagi karta hai |
-| Indicates | Ishara karta hai |
-| Explains | Samjhata hai |
-| Considered as | Samjha jata hai |
-| Related to | Mutaliq hota hai |
-| Associated with | Talluq rakhta hai |
-| Consists of | Par mushtamil hota hai |
-| Comprises | Par mushtamil hota hai |
-| Includes | Shamil karta hai |
-| Contains | Apne andar rakhta hai |
+| Word | Synonym | Antonym | Roman Urdu Meaning |
+|---|---|---|---|
+| Reveal | Disclose | Conceal | Zahir karna |
+| Brief | Short | Lengthy | Mukhtasar |
+| Scarce | Rare | Abundant | Kam dastiyab |
+| Antagonist | Opponent | Protagonist | Mukhalif / Kahani ka villain |
+| Sleepy | Drowsy | Alert | Neend mein |
+| Resemble | Look like | Differ | Mushabihat rakhna |
+| Awful | Terrible | Wonderful | Bohat bura |
+| Recent | New | Ancient | Haal hi ka |
+| Essential | Necessary | Optional | Bohat zaroori |
+| Genuine | Authentic | Fake | Asli / Haqeeqi |
+| Hostile | Unfriendly | Friendly | Dushmanana |
+| Diligent | Hardworking | Lazy | Mehnati |
+| Candid | Frank | Evasive | Saaf go |
+| Modern | Contemporary | Ancient | Jadeed |
+| Abundant | Plentiful | Scarce | Bohat zyada |
+| Conceal | Hide | Reveal | Chhupana |
+| Solve | Resolve | Complicate | Hal karna |
+| Error | Mistake | Correctness | Ghalti |
+| Include | Contain | Exclude | Shamil karna |
+| Predecessor | Forerunner | Successor | Pehle aane wala |
 
-## 2. Sentence ko connect karne wale words
+## PART 2: Connective Words / Linking Words
 
-| English Word | Roman Urdu Meaning |
-|---|---|
-| Which | Jo / Jis ka |
-| That | Ke / Jo |
-| Who | Kaun / Jo shakhs |
-| Where | Jahan |
-| When | Jab |
-| Because | Kyun ke |
-| Since | Chunke |
-| Although | Agarche / Halanke |
-| Even though | Is ke bawajood ke |
-| While | Jabke |
-| Whereas | Jabke / Is ke baraks |
-| If | Agar |
-| Unless | Jab tak nahi |
-| Whether | Kya / Aaya ke |
+Connective words sentences aur ideas ko aapas mein connect karte hain.
 
-## 3. Definition ko explain karne ke words
+### 1. Addition (Mazeed information)
 
-| English Word | Roman Urdu Meaning |
-|---|---|
-| Such as | Jaisay ke |
-| For example | Misal ke taur par |
-| For instance | Misal ke taur par |
-| Mainly | Bunyadi taur par |
-| Usually | Aam tor par |
-| Generally | Aam tor par |
-| Specifically | Khaas taur par |
-| Basically | Bunyadi taur par |
-| In other words | Doosre alfaaz mein |
-| In simple terms | Aasan alfaaz mein |
-| In particular | Khaas taur par |
-| Especially | Khaas kar |
+| Word | Similar Word | Opposite Idea | Roman Urdu Meaning |
+|---|---|---|---|
+| Also | Too | Instead | Bhi |
+| Moreover | Furthermore | However | Mazeed ye ke |
+| Furthermore | Moreover | Nevertheless | Is ke ilawa |
+| Besides | In addition | Instead | Is ke ilawa |
+| In addition | Moreover | On the other hand | Mazeed |
+| And | Also | But | Aur |
 
-## 4. Result aur comparison ke words
+### 2. Contrast (Opposite idea)
 
-| English Word | Roman Urdu Meaning |
-|---|---|
-| Therefore | Is liye |
-| Thus | Is tarah / Lehaza |
-| Hence | Lehaza |
-| Consequently | Natijatan |
-| However | Lekin |
-| Nevertheless | Is ke bawajood |
-| Moreover | Is ke ilawa |
-| Furthermore | Mazeed ye ke |
-| Similarly | Isi tarah |
-| Likewise | Isi tarah |
-| Unlike | Is ke baraks |
-| Instead | Is ke bajaye |
-| As a result | Natije ke taur par |
+| Word | Similar Word | Opposite Idea | Roman Urdu Meaning |
+|---|---|---|---|
+| But | However | Moreover | Lekin |
+| However | Nevertheless | Therefore | Is ke bawajood |
+| Although | Though | Because | Agarche |
+| Nevertheless | However | Therefore | Is ke bawajood |
+| Yet | But | Also | Phir bhi |
+| Instead | Rather | Similarly | Is ke bajaye |
+| On the other hand | In contrast | Similarly | Doosri taraf |
+| Despite | In spite of | Because of | Is ke bawajood |
 
-## 5. Computer Science aur Mathematics definitions ke useful words
+### 3. Result (Nateeja)
 
-| English Word | Roman Urdu Meaning |
-|---|---|
-| Process | Amal |
-| Method | Tareeqa |
-| System | Nizam |
-| Device | Aala |
-| Function | Kaam / Amal |
-| Operation | Karwai |
-| Structure | Banawat |
-| Data | Maloomat |
-| Information | Maloomat |
-| Storage | Mehfooz karna |
-| Retrieve | Wapas hasil karna |
-| Convert | Tabdeel karna |
-| Perform | Anjam dena |
-| Execute | Chalana / Amal karna |
-| Allow | Ijazat dena |
-| Enable | Qabil banana |
-| Require | Zaroorat hona |
-| Provide | Faraham karna |
-| Maintain | Barqarar rakhna |
-| Transfer | Muntaqil karna |
+| Word | Similar Word | Opposite Idea | Roman Urdu Meaning |
+|---|---|---|---|
+| Therefore | Thus | Because | Is liye |
+| Thus | Hence | However | Is tarah / Is liye |
+| Hence | Therefore | Although | Lehaza |
+| Consequently | As a result | Because | Natijatan |
+| Accordingly | Therefore | Nevertheless | Isi ke mutabiq |
+| As a result | Consequently | Because of | Natije ke taur par |
 
-## 6. ENG101 – Important Vocabulary
+### 4. Cause (Wajah)
 
-| Word | Roman Urdu Meaning |
-|---|---|
-| Pedantic | Ilm ka dikhawa karne wala |
-| Verbose | Zaroorat se zyada alfaaz istemal karna |
-| Ornate | Bohat sajawat wala |
-| Pompous | Khud ko bohat bara dikhane wala |
-| Optimistic | Umeed rakhne wala |
-| Pessimistic | Mayoos soch rakhne wala |
-| Bitter | Talkh / Karwa |
-| Tolerant | Bardasht karne wala |
-| Sentimental | Jazbati |
-| Humorous | Mazahiya |
-| Sympathetic | Hamdardi rakhne wala |
-| Objective | Ghair janibdar |
-| Irony | Tanaaz / Umeed ke ulat baat |
-| Critical | Tanqeedi |
-| Fallacy | Ghalat daleel / Ghalat logic |
+| Word | Similar Word | Opposite Idea | Roman Urdu Meaning |
+|---|---|---|---|
+| Because | Since | Therefore | Kyun ke |
+| Since | Because | As a result | Chunke |
+| Because of | Due to | Despite | Ki wajah se |
+| Due to | Because of | In spite of | Ki wajah se |
+| As | Since | Therefore | Kyun ke |
 
-## 7. Definition likhne ke ready-made sentence patterns
+### 5. Comparison (Mushabihat)
 
-**Pattern 1:**
-X refers to a process which is used to perform a specific task.
+| Word | Similar Word | Opposite Idea | Roman Urdu Meaning |
+|---|---|---|---|
+| Similarly | Likewise | Conversely | Isi tarah |
+| Likewise | Similarly | However | Isi tarah |
+| Equally | Similarly | Differently | Barabar |
+| Just like | Similar to | Unlike | Bilkul is tarah |
+| In the same way | Similarly | In contrast | Isi tarah |
 
-X aik aise amal ko kehte hain jo khaas kaam karne ke liye istemal hota hai.
+### 6. Example (Misal)
 
-**Pattern 2:**
-X is defined as a system that allows users to perform different operations.
+| Word | Similar Word | Opposite Idea | Roman Urdu Meaning |
+|---|---|---|---|
+| For example | For instance | In general | Misal ke taur par |
+| For instance | For example | Generally | Misal ke liye |
+| Such as | Like | Unlike | Jaisay ke |
+| To illustrate | For example | To summarize | Wazahat ke liye |
+| Including | Such as | Excluding | Shamil karte hue |
 
-X aik aisa nizam hai jo users ko mukhtalif kaam karne ki ijazat deta hai.
+### 7. Time / Series (Tarteeb aur waqt)
 
-**Pattern 3:**
-X consists of different components such as A, B and C.
+| Word | Similar Word | Opposite Idea | Roman Urdu Meaning |
+|---|---|---|---|
+| First | Firstly | Finally | Sab se pehle |
+| Next | Then | Previously | Agla |
+| Before | Earlier | After | Pehle |
+| After | Afterwards | Before | Baad mein |
+| Finally | Lastly | Initially | Aakhir mein |
+| Previously | Earlier | Afterwards | Is se pehle |
+| Meanwhile | At the same time | Later | Isi dauran |
+| During | While | After | Ke dauran |
+| Immediately | At once | Eventually | Foran |
+| Until | Till | From | Jab tak |
 
-X mukhtalif components par mushtamil hota hai, jaisay A, B aur C.
+**Important Note:** Connective words ke har word ka direct antonym nahi hota. Table mein "Opposite Idea" ka matlab opposite relationship dikhane wala connector hai.
 
-**Pattern 4:**
-X is important because it helps to improve the performance of a system.
+## PART 3: Exam ke liye 7 Categories Yaad Rakho
 
-X important hai kyun ke ye system ki performance behtar banata hai.
+1. Addition = Mazeed information
+2. Contrast = Opposite baat
+3. Comparison = Milti julti baat
+4. Example = Misal
+5. Cause = Wajah
+6. Result = Nateeja
+7. Time / Series = Tarteeb ya waqt
 
-**Pattern 5:**
-Although X has some limitations, it is useful in many situations.
+## PART 4: Important Exam Tricks
 
-Agarche X ki kuch limitations hain, lekin ye bohat si situations mein faidemand hai.
+- However / But / Although = Contrast
+- Because / Since / Due to = Cause
+- Therefore / Thus / Hence = Result
+- Moreover / Furthermore / Also = Addition
+- Similarly / Likewise = Comparison
+- For example / For instance = Example
+- First / Next / Finally = Time Sequence
 
----
-
-### Meri Advice
-
-Sab se pehle ye 10 phrases yaad karo:
-
-1. Refers to
-2. Consists of
-3. Which is used to
-4. Known as
-5. Such as
-6. Because
-7. Therefore
-8. Although
-9. Allows users to
-10. In other words
-
-In 10 phrases se tum apne university ke bohat se subjects ki definitions aur short answers likh sakte ho.
+**Revision Tip:** In words ko category ke hisaab se yaad karo. MCQ mein sentence ka meaning samajh kar correct connective choose karna easy ho jayega.
