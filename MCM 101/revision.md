@@ -342,3 +342,119 @@ Channel Capacity means the maximum amount of information a channel can carry.
 | Gerbner | 1956 | Event, perception and message |
 
 **Exam Tip:** Learn the model name, year, main elements and one simple example. These points will help you write a clear 3–5 marks answer.
+
+
+
+
+# MCM101 — Important Subjective Questions
+## Easy English Answers (3–5 Marks)
+
+### Q1. Why could the manuscripts of the monasteries not really affect life in Europe? (3 Marks)
+
+**Answer:**
+
+The manuscripts of monasteries could not greatly affect life in Europe because:
+
+1. Books were kept locked in monasteries.
+2. Common people could not easily read or use them.
+3. Books were very expensive to make.
+4. There was no proper system to find books in libraries.
+5. People could not easily use these books for education and learning.
+
+### Q2. Write a short note on the development of print media in Bombay. (3 Marks)
+
+**Answer:**
+
+The development of print media in Bombay started in 1789.
+
+1. **1789:** The Bombay Herald was started.
+2. **1790:** The Courier started publishing advertisements in Gujarati.
+3. **1791:** The Bombay Gazette was started.
+4. **1792:** The Bombay Gazette merged with the Bombay Herald.
+
+These newspapers helped develop print media in Bombay.
+
+### Q3. What do you know about Telex? (3 Marks)
+
+**Answer:**
+
+Telex is a communication system that combines telegraph and telephone technology. It was used to send written messages over long distances through machines called teletypes.
+
+1. Telex systems were developed around 1935.
+2. The first wide-coverage Telex network started in Germany during the 1930s.
+3. It was used to send messages quickly and reliably.
+4. It was an important method of long-distance communication.
+
+### Q4. Discuss briefly the journey of books from handwritten to printed editions. (5 Marks)
+
+**Answer:**
+
+The journey of books started with handwritten books and later changed to printed books.
+
+1. **7th to 13th Century:** Books were written by hand, mostly by monks in monasteries. Most books were about religion.
+
+2. **13th to 15th Century:** Books started covering other subjects like science and history. Universities also increased the demand for books.
+
+3. **Block Printing:** Printing started with wooden blocks. Each page was carved on a separate wooden block.
+
+4. **868 AD:** The Diamond Sutra was printed in China. It is the earliest known printed book.
+
+5. **1041 AD:** Bi Sheng invented movable type printing in China using clay characters.
+
+6. **1440s:** Johannes Gutenberg improved movable type printing in Europe and developed the printing press.
+
+7. **15th to 16th Century:** Printed books became more common and included religious books and other useful information.
+
+Printing made it easier and faster to produce many copies of books.
+
+### Q5. Mention any five developments which led the telephone to its present status, making it a great facility. (5 Marks)
+
+**Answer:**
+
+The telephone developed through many important inventions and improvements.
+
+1. **1863:** Johann Philipp Reis demonstrated a working electrical voice-transmission system.
+
+2. **1876:** Alexander Graham Bell received a patent for the first operational telephone.
+
+3. **1878:** The first manual telephone exchange was opened in New Haven, USA.
+
+4. **1881:** Long-distance telephone service became available.
+
+5. **1891:** The first automatic number-calling system was introduced.
+
+6. **1900:** Loading coils were introduced to reduce sound problems.
+
+7. **1912:** Vacuum tubes were used as telephone amplifiers.
+
+8. **1956:** An undersea cable connected telephone communication across the Atlantic.
+
+9. **1962:** Communication satellites improved telephone services.
+
+10. **1980:** Fibre-optic systems brought further improvements to communication.
+
+These developments made the telephone faster, clearer and more useful for people.
+
+### Q6. Briefly discuss the development of print media in Madras (Chennai). (5 Marks)
+
+**Answer:**
+
+The development of print media in Madras, now called Chennai, started in 1785.
+
+1. **1785:** The Madras Courier was started by Richard Johnson, who was a government printer.
+
+2. **1791:** Hugh Boyd left the Courier and started another newspaper called the Hurkaru.
+
+3. **1792:** The Hurkaru stopped publishing after the death of its founder, Hugh Boyd.
+
+4. **1795:** Two more newspapers, the Madras Gazette and India Herald, were started.
+
+5. The Madras Courier was given the responsibility of publishing official government information.
+
+6. **1878:** The Hindu newspaper was founded and played an important role in India's independence movement.
+
+These newspapers helped the growth of print media in Madras.
+
+
+
+
